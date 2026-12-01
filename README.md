@@ -15,6 +15,11 @@
 
 <h3>Software engineer building dependable web platforms, APIs, and applied AI systems.</h3>
 
+<p>
+  <strong>GitHub contribution ranking · Tanzania</strong><br />
+  <a href="https://user-badge.committers.top/tanzania_private/PHENOMVALENCE"><img src="https://user-badge.committers.top/tanzania_private/PHENOMVALENCE.svg" alt="committers.top ranking: most active GitHub users in Tanzania, private contributions included" /></a>
+</p>
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=0969DA&center=true&vCenter=true&repeat=true&width=650&height=28&lines=Designing+systems+that+stay+understandable;Shipping+secure+APIs+and+product+workflows;Turning+data+into+useful+intelligent+software" alt="Animated focus: systems, APIs, and intelligent software" /></a>
 
 <p>
@@ -179,9 +184,6 @@ I turn product requirements into maintainable software: responsive interfaces, s
 
 <img src="https://raw.githubusercontent.com/PHENOMVALENCE/PHENOMVALENCE/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution trail" width="100%" />
 
-<br />
-
-<a href="https://user-badge.committers.top/tanzania_private/PHENOMVALENCE"><img src="https://user-badge.committers.top/tanzania_private/PHENOMVALENCE.svg" alt="committers.top ranking: most active GitHub users in Tanzania, private contributions included" /></a>
 
 </div>
 
